@@ -1,0 +1,2167 @@
+{
+  "hour_stats": {
+    "0": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "1": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "2": {
+      "up": 51,
+      "down": 9,
+      "total": 60
+    },
+    "3": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "4": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "5": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "6": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "7": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "8": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "9": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "10": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "11": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "12": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "13": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "14": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "15": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "16": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "17": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "18": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "19": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "20": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "21": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "22": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    },
+    "23": {
+      "up": 0,
+      "down": 0,
+      "total": 0
+    }
+  },
+  "strategy_matrix": {
+    "explore_2": {
+      "regime:neutral": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 3,
+        "pnl": -24.24
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -24.0
+      },
+      "regime:neutral+hour:2": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.24
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -24.0
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -24.0
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      }
+    },
+    "g23_151": {
+      "regime:neutral": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 3,
+        "pnl": -50.5
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -50.0
+      },
+      "regime:neutral+hour:2": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.5
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -50.0
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -50.0
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      }
+    },
+    "explore_1": {
+      "regime:neutral": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 3,
+        "pnl": -24.99
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -50.0
+      },
+      "regime:neutral+hour:2": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 25.01
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 2,
+        "pnl": -24.49
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 2,
+        "pnl": -24.49
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.51
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      }
+    },
+    "g23_161": {
+      "regime:neutral": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 2,
+        "pnl": -11.76
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "regime:neutral+hour:2": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -12.0
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.24
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.24
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.24
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.24
+      }
+    },
+    "explore_5": {
+      "regime:neutral": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.44
+      },
+      "vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "regime:neutral+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      },
+      "vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      }
+    },
+    "g23_155": {
+      "regime:neutral": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "hour:2": {
+        "wins": 3,
+        "losses": 0,
+        "pnl": 74.51
+      },
+      "vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "regime:neutral+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 49.0
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      }
+    },
+    "g23_158": {
+      "regime:neutral": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.51
+      },
+      "vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "regime:neutral+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 25.51
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      }
+    },
+    "g23_171": {
+      "regime:neutral": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.98
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 2,
+        "pnl": 0.02
+      },
+      "vol:normal": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.4
+      },
+      "regime:neutral+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.98
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.98
+      },
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.2
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.38
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.2
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.2
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -39.16
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -39.16
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -19.58
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -19.58
+      }
+    },
+    "g23_175": {
+      "regime:neutral": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.36
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.36
+      },
+      "vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.36
+      },
+      "regime:neutral+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.36
+      },
+      "regime:neutral+vol:normal": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.36
+      }
+    },
+    "g23_152": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      }
+    },
+    "g23_167": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 2,
+        "pnl": -18.36
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.36
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -36.0
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -36.0
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      }
+    },
+    "wide_early": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 2,
+        "pnl": -18.36
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.36
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bull": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -36.0
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 0,
+        "losses": 2,
+        "pnl": -36.0
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      }
+    },
+    "g23_166": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 21.12
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 43.12
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.44
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.44
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      }
+    },
+    "g23_177": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 17.28
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 35.28
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.36
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.36
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.0
+      }
+    },
+    "g23_150": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      }
+    },
+    "g23_169": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 14.4
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 29.4
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.3
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.3
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -15.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -15.0
+      }
+    },
+    "g23_153": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      }
+    },
+    "agree_early": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 21.12
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 43.12
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.44
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.44
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -22.0
+      }
+    },
+    "g23_178": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.46
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 18.08
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 36.92
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.46
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.46
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.38
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.38
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 18.46
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.84
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -18.84
+      }
+    },
+    "explore_3": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 24.0
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 49.0
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.5
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.5
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      }
+    },
+    "g23_159": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 23.52
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 23.52
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 11.76
+      }
+    },
+    "g23_160": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 24.0
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 49.0
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.5
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.5
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -25.0
+      }
+    },
+    "g23_170": {
+      "regime:strong_bear": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "hour:2": {
+        "wins": 2,
+        "losses": 1,
+        "pnl": 14.4
+      },
+      "vol:low": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 29.4
+      },
+      "regime:strong_bear+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bear+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.3
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.3
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -15.0
+      },
+      "regime:strong_bull+vol:normal": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -15.0
+      }
+    },
+    "agree_mid": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      }
+    },
+    "safe_hours": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      }
+    },
+    "g23_154": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      }
+    },
+    "g23_179": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      }
+    },
+    "explore_6": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 24.5
+      }
+    },
+    "v5_proven": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 19.6
+      }
+    },
+    "explore_0": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 14.7
+      }
+    },
+    "g23_164": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      }
+    },
+    "g23_173": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 17.64
+      }
+    },
+    "velocity_snipe": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 21.56
+      }
+    },
+    "g23_174": {
+      "regime:strong_bull": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "regime:strong_bull+hour:2": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      },
+      "regime:strong_bull+vol:low": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 22.44
+      }
+    }
+  },
+  "windows": [
+    {
+      "timestamp": 1773886803.6141646,
+      "slug": "btc-updown-5m-1773886800_explore_2",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6141646,
+      "slug": "btc-updown-5m-1773886800_g23_151",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6141646,
+      "slug": "btc-updown-5m-1773886800_explore_1",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6141646,
+      "slug": "btc-updown-5m-1773886800_g23_161",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6141646,
+      "slug": "btc-updown-5m-1773886800_explore_5",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6156695,
+      "slug": "btc-updown-5m-1773886800_g23_155",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6156695,
+      "slug": "btc-updown-5m-1773886800_g23_158",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6156695,
+      "slug": "btc-updown-5m-1773886800_g23_171",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773886803.6156695,
+      "slug": "btc-updown-5m-1773886800_g23_175",
+      "outcome": "Down",
+      "oracle_open": 71180.32,
+      "oracle_close": 71159.68381954,
+      "move_pct": -0.028991412879292928,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9484463,
+      "slug": "btc-updown-5m-1773887100_explore_2",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_152",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_167",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_wide_early",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_explore_1",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_166",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_177",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_150",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_169",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_g23_153",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887103.9504442,
+      "slug": "btc-updown-5m-1773887100_agree_early",
+      "outcome": "Up",
+      "oracle_open": 71159.68381954,
+      "oracle_close": 71199.928,
+      "move_pct": 0.05655474884072492,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_explore_2",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_g23_151",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_explore_1",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_wide_early",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_explore_5",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_g23_167",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_g23_171",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_g23_158",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_g23_161",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5017161,
+      "slug": "btc-updown-5m-1773887400_g23_160",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_explore_3",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_g23_159",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_g23_166",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_agree_early",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_agree_mid",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_safe_hours",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_g23_154",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_g23_155",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_g23_169",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5046644,
+      "slug": "btc-updown-5m-1773887400_g23_177",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_g23_178",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_g23_179",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_explore_6",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_v5_proven",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_explore_0",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_g23_170",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_g23_164",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_g23_173",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887403.5076647,
+      "slug": "btc-updown-5m-1773887400_velocity_snipe",
+      "outcome": "Up",
+      "oracle_open": 71198.57,
+      "oracle_close": 71245.65692892,
+      "move_pct": 0.06613465540107182,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.04036,
+      "slug": "btc-updown-5m-1773887700_explore_2",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_167",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_wide_early",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_explore_1",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_agree_early",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_169",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_171",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_178",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_151",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_177",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    },
+    {
+      "timestamp": 1773887706.0433598,
+      "slug": "btc-updown-5m-1773887700_g23_160",
+      "outcome": "Up",
+      "oracle_open": 71245.65692892,
+      "oracle_close": 71237.28567747,
+      "move_pct": -0.011749841058164127,
+      "hour": 2,
+      "btc_price": 0
+    }
+  ],
+  "saved_at": 1773888603.0117269
+}
